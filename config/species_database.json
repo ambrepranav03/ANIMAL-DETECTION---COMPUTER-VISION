@@ -1,0 +1,473 @@
+{
+  "_comment": "Species to diet database. Diet comes from here, NOT from the model. A species is only 'supported' if the loaded model has a class that maps to it.",
+  "species": [
+    {
+      "key": "lion",
+      "common_name": "Lion",
+      "scientific_name": "Panthera leo",
+      "diet": "carnivore",
+      "description": "Social apex predator of African savannas that hunts cooperatively in prides.",
+      "aliases": [
+        "lions"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "tiger",
+      "common_name": "Tiger",
+      "scientific_name": "Panthera tigris",
+      "diet": "carnivore",
+      "description": "Largest living cat; a solitary ambush predator of Asian forests and grasslands.",
+      "aliases": [
+        "tigers"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "leopard",
+      "common_name": "Leopard",
+      "scientific_name": "Panthera pardus",
+      "diet": "carnivore",
+      "description": "Adaptable, solitary big cat that often hoists kills into trees.",
+      "aliases": [
+        "leopards"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "cheetah",
+      "common_name": "Cheetah",
+      "scientific_name": "Acinonyx jubatus",
+      "diet": "carnivore",
+      "description": "The fastest land animal; a daytime sprint hunter of open grassland.",
+      "aliases": [
+        "cheetahs"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "jaguar",
+      "common_name": "Jaguar",
+      "scientific_name": "Panthera onca",
+      "diet": "carnivore",
+      "description": "Powerful big cat of the Americas with an exceptionally strong bite.",
+      "aliases": [
+        "jaguar (animal)"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "cougar",
+      "common_name": "Cougar",
+      "scientific_name": "Puma concolor",
+      "diet": "carnivore",
+      "description": "Large American cat, also called puma or mountain lion.",
+      "aliases": [
+        "puma",
+        "mountain lion"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "lynx",
+      "common_name": "Lynx",
+      "scientific_name": "Lynx lynx",
+      "diet": "carnivore",
+      "description": "Medium wild cat with tufted ears and a short tail.",
+      "aliases": [
+        "bobcat"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "wolf",
+      "common_name": "Wolf",
+      "scientific_name": "Canis lupus",
+      "diet": "carnivore",
+      "description": "Pack-hunting canid and the ancestor of domestic dogs.",
+      "aliases": [
+        "grey wolf",
+        "gray wolf",
+        "timber wolf"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "fox",
+      "common_name": "Fox",
+      "scientific_name": "Vulpes vulpes",
+      "diet": "carnivore",
+      "description": "Small, agile canid of the order Carnivora.",
+      "aliases": [
+        "red fox"
+      ],
+      "notes": "Foxes are opportunistic and eat fruit and insects as well as prey. They are classed as carnivores here (predators, per the project brief). Edit config/species_database.json to change this."
+    },
+    {
+      "key": "hyena",
+      "common_name": "Hyena",
+      "scientific_name": "Crocuta crocuta",
+      "diet": "carnivore",
+      "description": "Powerful scavenger and active hunter with a very strong bite.",
+      "aliases": [
+        "spotted hyena",
+        "hyenas"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "crocodile",
+      "common_name": "Crocodile",
+      "scientific_name": "Crocodylus spp.",
+      "diet": "carnivore",
+      "description": "Large semi-aquatic reptile and ambush predator.",
+      "aliases": [
+        "crocodiles",
+        "alligator"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "polar bear",
+      "common_name": "Polar Bear",
+      "scientific_name": "Ursus maritimus",
+      "diet": "carnivore",
+      "description": "Arctic bear that eats mostly seals; the most carnivorous bear.",
+      "aliases": [
+        "polar_bear"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "cat",
+      "common_name": "Cat (domestic)",
+      "scientific_name": "Felis catus",
+      "diet": "carnivore",
+      "description": "Domestic cat; an obligate carnivore.",
+      "aliases": [
+        "domestic cat",
+        "kitten"
+      ],
+      "notes": "Included because the generic COCO fallback model detects cats. It will raise a carnivore alert."
+    },
+    {
+      "key": "elephant",
+      "common_name": "Elephant",
+      "scientific_name": "Loxodonta africana / Elephas maximus",
+      "diet": "herbivore",
+      "description": "Largest land animal; a herbivore eating grasses, bark and fruit.",
+      "aliases": [
+        "elephants"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "deer",
+      "common_name": "Deer",
+      "scientific_name": "Cervidae",
+      "diet": "herbivore",
+      "description": "Hoofed browsing and grazing herbivores, many with antlers.",
+      "aliases": [
+        "moose",
+        "stag",
+        "reindeer"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "giraffe",
+      "common_name": "Giraffe",
+      "scientific_name": "Giraffa camelopardalis",
+      "diet": "herbivore",
+      "description": "Tallest land animal; browses leaves from tall acacia trees.",
+      "aliases": [
+        "giraffes"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "zebra",
+      "common_name": "Zebra",
+      "scientific_name": "Equus quagga",
+      "diet": "herbivore",
+      "description": "Striped grazing equid of African grasslands.",
+      "aliases": [
+        "zebras"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "horse",
+      "common_name": "Horse",
+      "scientific_name": "Equus ferus caballus",
+      "diet": "herbivore",
+      "description": "Domestic grazing herbivore.",
+      "aliases": [
+        "horses",
+        "pony"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "donkey",
+      "common_name": "Donkey",
+      "scientific_name": "Equus africanus asinus",
+      "diet": "herbivore",
+      "description": "Domestic equid used as a working animal.",
+      "aliases": [
+        "donkeys"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "cow",
+      "common_name": "Cow",
+      "scientific_name": "Bos taurus",
+      "diet": "herbivore",
+      "description": "Domestic cattle; a ruminant grazer.",
+      "aliases": [
+        "cattle",
+        "bull",
+        "ox",
+        "cows"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "goat",
+      "common_name": "Goat",
+      "scientific_name": "Capra hircus",
+      "diet": "herbivore",
+      "description": "Hardy domestic browser and grazer.",
+      "aliases": [
+        "goats"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "sheep",
+      "common_name": "Sheep",
+      "scientific_name": "Ovis aries",
+      "diet": "herbivore",
+      "description": "Domestic woolly grazer.",
+      "aliases": [
+        "sheeps",
+        "lamb",
+        "ram"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "rabbit",
+      "common_name": "Rabbit",
+      "scientific_name": "Oryctolagus cuniculus",
+      "diet": "herbivore",
+      "description": "Small burrowing grazer.",
+      "aliases": [
+        "rabbits",
+        "hare"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "rhinoceros",
+      "common_name": "Rhinoceros",
+      "scientific_name": "Rhinocerotidae",
+      "diet": "herbivore",
+      "description": "Heavy, horned herbivore of Africa and Asia.",
+      "aliases": [
+        "rhino",
+        "rhinos"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "buffalo",
+      "common_name": "Buffalo",
+      "scientific_name": "Bubalus / Syncerus spp.",
+      "diet": "herbivore",
+      "description": "Large bovine grazer of Africa and Asia.",
+      "aliases": [
+        "water buffalo",
+        "cape buffalo"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "bison",
+      "common_name": "Bison",
+      "scientific_name": "Bison bison",
+      "diet": "herbivore",
+      "description": "Massive North American grazing bovine.",
+      "aliases": [
+        "american bison"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "camel",
+      "common_name": "Camel",
+      "scientific_name": "Camelus spp.",
+      "diet": "herbivore",
+      "description": "Desert-adapted herbivore that stores fat in its hump(s).",
+      "aliases": [
+        "camels",
+        "dromedary"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "kangaroo",
+      "common_name": "Kangaroo",
+      "scientific_name": "Macropus spp.",
+      "diet": "herbivore",
+      "description": "Hopping Australian marsupial grazer.",
+      "aliases": [
+        "kangaroos"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "hippopotamus",
+      "common_name": "Hippopotamus",
+      "scientific_name": "Hippopotamus amphibius",
+      "diet": "herbivore",
+      "description": "Semi-aquatic herbivore that grazes on land at night.",
+      "aliases": [
+        "hippo",
+        "hippos"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "antelope",
+      "common_name": "Antelope",
+      "scientific_name": "Antilopinae",
+      "diet": "herbivore",
+      "description": "Fast, slender grazing and browsing bovids.",
+      "aliases": [
+        "antelopes",
+        "gazelle",
+        "impala"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "giant panda",
+      "common_name": "Giant Panda",
+      "scientific_name": "Ailuropoda melanoleuca",
+      "diet": "herbivore",
+      "description": "A bear that eats almost only bamboo.",
+      "aliases": [
+        "panda",
+        "pandas"
+      ],
+      "notes": "Taxonomically a carnivoran, but its diet is >99% plant matter, so it is classed as a herbivore."
+    },
+    {
+      "key": "bear",
+      "common_name": "Bear (generic)",
+      "scientific_name": "Ursidae",
+      "diet": "omnivore",
+      "description": "Generic bear class used by the COCO fallback model.",
+      "aliases": [],
+      "notes": "Most bears are omnivores, but polar bears are carnivores. A generic 'bear' class cannot tell them apart, so it is treated as omnivore."
+    },
+    {
+      "key": "brown bear",
+      "common_name": "Brown Bear",
+      "scientific_name": "Ursus arctos",
+      "diet": "omnivore",
+      "description": "Large omnivore eating berries, roots, fish and meat.",
+      "aliases": [
+        "grizzly",
+        "grizzly bear",
+        "kodiak"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "black bear",
+      "common_name": "Black Bear",
+      "scientific_name": "Ursus americanus",
+      "diet": "omnivore",
+      "description": "Mostly plant-eating omnivore of North American forests.",
+      "aliases": [
+        "american black bear"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "wild boar",
+      "common_name": "Wild Boar",
+      "scientific_name": "Sus scrofa",
+      "diet": "omnivore",
+      "description": "Omnivorous wild pig that roots for plants, insects and carrion.",
+      "aliases": [
+        "boar"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "pig",
+      "common_name": "Pig",
+      "scientific_name": "Sus scrofa domesticus",
+      "diet": "omnivore",
+      "description": "Domestic omnivore.",
+      "aliases": [
+        "pigs",
+        "hog"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "raccoon",
+      "common_name": "Raccoon",
+      "scientific_name": "Procyon lotor",
+      "diet": "omnivore",
+      "description": "Adaptable omnivorous scavenger.",
+      "aliases": [
+        "racoon",
+        "raccoons"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "monkey",
+      "common_name": "Monkey",
+      "scientific_name": "Cercopithecidae / Platyrrhini",
+      "diet": "omnivore",
+      "description": "Primates that eat fruit, leaves, insects and small animals.",
+      "aliases": [
+        "macaque",
+        "baboon",
+        "monkeys",
+        "langur"
+      ],
+      "notes": ""
+    },
+    {
+      "key": "dog",
+      "common_name": "Dog (domestic)",
+      "scientific_name": "Canis lupus familiaris",
+      "diet": "omnivore",
+      "description": "Domestic dog; omnivorous.",
+      "aliases": [
+        "dogs",
+        "puppy"
+      ],
+      "notes": "Included because the COCO fallback detects dogs."
+    },
+    {
+      "key": "bird",
+      "common_name": "Bird (generic)",
+      "scientific_name": "Aves",
+      "diet": "omnivore",
+      "description": "Generic bird class from the COCO fallback model.",
+      "aliases": [
+        "birds"
+      ],
+      "notes": "Bird diets vary hugely (seeds to raptors). The generic class cannot determine diet and is shown as omnivore."
+    }
+  ]
+}

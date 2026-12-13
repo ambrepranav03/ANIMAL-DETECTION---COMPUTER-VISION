@@ -1,0 +1,2 @@
+# Only needed for training/download_dataset.py (Open Images download). Large package.
+fiftyone>=1.0
